@@ -1,0 +1,404 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:background="@color/white"
+    android:layout_height="match_parent"
+    tools:context=".ui.MainActivity">
+
+    <TextView
+        android:id="@+id/tvSelamatDatang"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Selamat Datang"
+        android:textColor="@color/black"
+        android:textSize="14sp"
+        android:layout_marginTop="13dp"
+        android:layout_marginStart="10dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@id/lottieHomeMain"/>
+
+    <TextView
+        android:id="@+id/tvNameUser"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Lorem Ipsum"
+        android:textColor="@color/black"
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:textAllCaps="true"
+        android:layout_marginTop="-5dp"
+        android:layout_marginStart="10dp"
+        app:layout_constraintTop_toBottomOf="@id/tvSelamatDatang"
+        app:layout_constraintStart_toEndOf="@id/lottieHomeMain"/>
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/lottieHomeMain"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/iconps"
+        app:lottie_speed="0.5"
+        android:layout_margin="10dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cdBgMain"
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="10dp"
+        android:layout_marginTop="20dp"
+        app:cardBackgroundColor="@android:color/holo_green_dark"
+        app:layout_constraintTop_toBottomOf="@id/lottieHomeMain"
+        app:cardCornerRadius="5dp"
+        app:cardElevation="0dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="10dp">
+
+            <ImageView
+                android:layout_width="100dp"
+                android:layout_height="match_parent"
+                android:layout_marginTop="15dp"
+                android:layout_marginBottom="15dp"
+                android:layout_marginEnd="15dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:src="@drawable/chart_dashboard"/>
+
+            <TextView
+                android:id="@+id/tvTextDasboardMain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Dasboard"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textSize="16sp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"/>
+
+            <TextView
+                android:id="@+id/tvTextNilaiPenjualanMain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Rp 99.999.999"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:layout_marginTop="7dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvTextDasboardMain"/>
+
+            <TextView
+                android:id="@+id/tvTextPenjualan"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Penjualan"
+                android:textColor="@color/white"
+                android:layout_marginTop="-5dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvTextNilaiPenjualanMain"/>
+
+            <TextView
+                android:id="@+id/tvTextMemberMain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Member"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:layout_marginBottom="-5dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintBottom_toTopOf="@id/tvMemberDasboardMain"/>
+
+            <TextView
+                android:id="@+id/tvMemberDasboardMain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/white"
+                android:textSize="12sp"
+                android:layout_marginBottom="-5dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintBottom_toBottomOf="parent"/>
+
+            <TextView
+                android:id="@+id/tvTextAvailabilityMain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Availability"
+                android:textColor="@color/white"
+                android:layout_marginBottom="-5dp"
+                android:layout_marginStart="15dp"
+                android:textSize="12sp"
+                app:layout_constraintStart_toEndOf="@id/tvTextMemberMain"
+                app:layout_constraintBottom_toTopOf="@id/tvMemberDasboardMain"/>
+
+            <TextView
+                android:id="@+id/tvAvailabilityDasboardMain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/white"
+                android:layout_marginBottom="-5dp"
+                android:textSize="12sp"
+                app:layout_constraintStart_toStartOf="@id/tvTextAvailabilityMain"
+                app:layout_constraintBottom_toBottomOf="parent"/>
+
+            <TextView
+                android:id="@+id/tvTextBookingMain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Booking"
+                android:textColor="@color/white"
+                android:layout_marginBottom="-5dp"
+                android:layout_marginStart="15dp"
+                android:textSize="12sp"
+                app:layout_constraintStart_toEndOf="@id/tvTextAvailabilityMain"
+                app:layout_constraintBottom_toTopOf="@id/tvMemberDasboardMain"/>
+
+            <TextView
+                android:id="@+id/tvBookingDasboardMain"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0"
+                android:textColor="@color/white"
+                android:layout_marginBottom="-5dp"
+                android:textSize="12sp"
+                app:layout_constraintStart_toStartOf="@id/tvTextBookingMain"
+                app:layout_constraintBottom_toBottomOf="parent"/>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <TextView
+        android:id="@+id/textMenuMain"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Menu"
+        android:textColor="@color/black"
+        android:layout_marginTop="15dp"
+        android:layout_marginStart="10dp"
+        android:textSize="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cdBgMain"/>
+
+    <LinearLayout
+        android:id="@+id/llMenuTopMain"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:padding="5dp"
+        android:orientation="horizontal"
+        app:layout_constraintTop_toBottomOf="@id/textMenuMain">
+
+        <ImageView
+            android:id="@+id/imgMemberMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/baseline_people_24"/>
+
+        <ImageView
+            android:id="@+id/imgStatusMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/baseline_approval_24"/>
+
+        <ImageView
+            android:id="@+id/imgBookingMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/baseline_article_24"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llTextTopMain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="5dp"
+        android:layout_marginTop="-10dp"
+        app:layout_constraintTop_toBottomOf="@id/llMenuTopMain">
+
+        <TextView
+            android:id="@+id/tvMemberMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:textColor="@android:color/holo_green_dark"
+            android:text="Member"/>
+
+        <TextView
+            android:id="@+id/tvavailabilityMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:textColor="@android:color/holo_green_dark"
+            android:text="Availability"/>
+
+        <TextView
+            android:id="@+id/tvBookingMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:textColor="@android:color/holo_green_dark"
+            android:text="Booking"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llMenuMidMain"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:padding="5dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="5dp"
+        app:layout_constraintTop_toBottomOf="@id/llTextTopMain">
+
+        <ImageView
+            android:id="@+id/imgReportMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/baseline_call_made_24"/>
+
+        <ImageView
+            android:id="@+id/imgLogoutMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:src="@drawable/baseline_logout_24"/>
+
+        <ImageView
+            android:id="@+id/imgAddMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:visibility="invisible"
+            android:src="@drawable/baseline_playlist_add_24"/>
+
+        <ImageView
+            android:id="@+id/imgPriceMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:visibility="gone"
+            android:src="@drawable/baseline_currency_exchange_24"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llTextMidMain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="5dp"
+        android:layout_marginTop="-10dp"
+        app:layout_constraintTop_toBottomOf="@id/llMenuMidMain">
+
+        <TextView
+            android:id="@+id/tvReportMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:textColor="@android:color/holo_green_dark"
+            android:text="Report"/>
+
+        <TextView
+            android:id="@+id/tvLogoutMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:textColor="@android:color/holo_green_dark"
+            android:text="Logout"/>
+
+        <TextView
+            android:id="@+id/tvAddMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:visibility="invisible"
+            android:textColor="@android:color/holo_green_dark"
+            android:text="Add"/>
+
+        <TextView
+            android:id="@+id/tvPriceMain"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:visibility="gone"
+            android:textColor="@android:color/holo_green_dark"
+            android:text="Price"/>
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llMenuBottomMain"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:padding="5dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="5dp"
+        app:layout_constraintTop_toBottomOf="@id/llTextMidMain">
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"/>
+
+        <ImageView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"/>
+    </LinearLayout>
+
+    <LinearLayout
+        android:id="@+id/llTextBottomMain"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="5dp"
+        android:layout_marginTop="-10dp"
+        app:layout_constraintTop_toBottomOf="@id/llMenuBottomMain">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:textColor="@android:color/holo_green_dark"/>
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:textAlignment="center"
+            android:textSize="12sp"
+            android:textColor="@android:color/holo_green_dark"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
